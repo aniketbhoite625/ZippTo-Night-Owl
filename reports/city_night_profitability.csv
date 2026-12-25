@@ -1,0 +1,5 @@
+city,total_orders,margin_before_store_cost,store_cost,contribution_margin,margin_per_order
+Hyderabad,5061,251303.83,515200.0,-263896.17,-52.14
+Gurugram,5239,249820.05,515200.0,-265379.95,-50.65
+Mumbai,8973,430778.42,515200.0,-84421.58,-9.41
+Bengaluru,10070,497384.28,515200.0,-17815.72,-1.77

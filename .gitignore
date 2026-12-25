@@ -1,0 +1,33 @@
+# API credentials
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Python cache and environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Raw and customer-level data
+data/raw/
+data/processed/*
+!data/processed/chatbot_analytics.db
+
+# Development backups
+*_backup.py
+*_before_*.py
+
+# Local API testing scripts
+src/test_gemini.py
+src/test_ai_response.py
+src/test_business_answer.py
+src/debug_chatbot.py
+
+# Editor and temporary files
+.vscode/
+*.tmp
+Thumbs.db
+
+# Local report backups
+reports/local_backup/

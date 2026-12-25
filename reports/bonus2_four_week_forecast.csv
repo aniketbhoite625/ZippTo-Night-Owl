@@ -1,0 +1,5 @@
+forecast_week,week_start,week_end,model,forecast_orders,approx_lower,approx_upper
+9,2026-11-23,2026-11-29,Naive,3538,3306,3770
+10,2026-11-30,2026-12-06,Naive,3538,3210,3866
+11,2026-12-07,2026-12-13,Naive,3538,3137,3939
+12,2026-12-14,2026-12-20,Naive,3538,3075,4001

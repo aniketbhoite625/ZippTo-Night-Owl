@@ -1,0 +1,14 @@
+metric,count
+Raw rows,340249
+Raw repeated order IDs,3702
+Exact duplicates removed,1133
+Test rows removed,911
+Phase 2 duplicates removed,2558
+Total duplicates removed,3691
+Duplicate count difference,11
+Raw UTC timestamps,102224
+Cleaned transactions,335647
+Delivered orders,316981
+Refund records,10005
+Cancelled orders,8661
+Remaining duplicate IDs,0

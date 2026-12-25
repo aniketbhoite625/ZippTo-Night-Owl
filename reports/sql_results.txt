@@ -1,0 +1,27 @@
+
+QUESTION 1
+------------------------------------------------------------
+ total_delivered_orders
+                 316981
+
+QUESTION 3
+------------------------------------------------------------
+ total_orders  night_orders  night_order_share_pct
+       173726         29343                  16.89
+
+QUESTION 4
+------------------------------------------------------------
+hour_band  total_orders  average_order_value
+      Day        144383               575.30
+    Night         29343               475.08
+
+QUESTION 5
+------------------------------------------------------------
+hour_band  total_orders  on_time_orders  on_time_percentage
+      Day        144383           96136               66.58
+    Night         29343           23566               80.31
+
+QUESTION 8
+------------------------------------------------------------
+ total_night_customers  repeat_customers  night_repeat_rate_pct
+                  8968              7687                  85.72
