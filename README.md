@@ -19,7 +19,7 @@ its current operating strategy.
 
 ## Project Links
 
-- Live Dashboard: Pending deployment
+- Live Dashboard: https://zippto-night-owl-analyticss.streamlit.app/
 - Final Analysis Report: [PDF](reports/ZippTo_Final_Report.pdf)
 - CFO Decision Memo: [PDF](reports/ZippTo_CFO_Memo.pdf)
 - AI Judgment: [Documentation](reports/ai_judgment.md)

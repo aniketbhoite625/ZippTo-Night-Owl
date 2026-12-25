@@ -719,9 +719,25 @@ story.append(para(
 ))
 
 story.append(para(
-    "Local runtime testing was completed. Public "
-    "deployment and data-sharing authorization "
-    "remain pending."
+    "Local and cloud runtime testing was completed. "
+    "The public dashboard was deployed on Streamlit Community Cloud "
+    "and anonymous access was verified in incognito mode. "
+    "Only aggregate analytical results are published; "
+    "the original dataset is excluded."
+))
+
+story.append(para(
+    "Live dashboard: "
+    '<link href="https://zippto-night-owl-analyticss.streamlit.app/" color="blue">'
+    "https://zippto-night-owl-analyticss.streamlit.app/"
+    "</link>"
+))
+
+story.append(para(
+    "GitHub repository: "
+    '<link href="https://github.com/aniketbhoite625/ZippTo-Night-Owl" color="blue">'
+    "https://github.com/aniketbhoite625/ZippTo-Night-Owl"
+    "</link>"
 ))
 
 story.append(para(
